@@ -1,4 +1,4 @@
-import { Tip, Warning } from "@/components/Advice";
+import { Note, Tip } from "@/components/Advice";
 
 # TypeScript Versions
 
@@ -6,13 +6,13 @@ TSTyche has everything needed to verify that types are compatible across TypeScr
 
 ## Supported Versions
 
-Currently TypeScript `>=5.4` can be used for testing.
+TSTyche supports testing against TypeScript `>=5.4 <7.0 || >=7.1`.
 
-<Warning>
+<Note>
 
-TypeScript 7 is not yet supported by TSTyche. Track progress in [#443](https://github.com/tstyche/tstyche/issues/443).
+TypeScript `7.0` is not supported because it does not provide a programmatic API. This version is automatically excluded from ranges such as `>=5.6`.
 
-</Warning>
+</Note>
 
 <Tip>
 
@@ -29,12 +29,6 @@ Projects declare TypeScript compatibility in one of two ways:
 
 ### Single Version
 
-<Warning>
-
-**TS7 support.** When TypeScript 7 is installed, TSTyche will fall back to `6.0`.
-
-</Warning>
-
 If the `typescript` package is installed, TSTyche will load it. Otherwise, the latest version is used.
 
 To test against a different version, pass the version with the [`--target`](../reference/command-line.mdx#target) command line option or use the [`target`](../reference/config-file.mdx#target) configuration option.
@@ -46,12 +40,6 @@ The TypeScript version is shown in the output:
 ```
 
 ### Range of Versions
-
-<Warning>
-
-**TS7 support.** The ranges do not include TypeScript 7, the implicit upper bound is `6.0`.
-
-</Warning>
 
 TypeScript follows the Semantic Versioning specification [partially](https://github.com/microsoft/TypeScript/wiki/TypeScript's-Release-Process). A patch release holds only bug fixes, but a minor release may introduce breaking changes. This means an upgrade from `5.6` to `5.7` can break types.
 
@@ -106,12 +94,6 @@ test("isUint8Array", () => {
 Placing this directive at the top of the file applies the condition to the whole file.
 
 ## Early Warnings
-
-<Warning>
-
-**TS7 support.** When requested for `latest`, TSTyche will fall back to `6.0`. The `beta`, `next` and `rc` tags cannot be used.
-
-</Warning>
 
 TSTyche supports `beta`, `latest`, `next` and `rc` as the target tags. Use them as one-off commands or in continuous integration workflows.
 

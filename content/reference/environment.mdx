@@ -33,7 +33,7 @@ The number of times to retry a failed HTTP request.
 
 ### `TSTYCHE_FETCH_TIMEOUT` [#fetch-timeout]
 
-- Default: `30`
+- Default: `60`; or `180`, when in continuous integration environments.
 - Type: number
 
 The maximum number of seconds to wait before an HTTP request times out. The value of `0` disables the timeout.
@@ -68,11 +68,11 @@ The base URL of the `npm` registry to use.
 
 The directory where the fetched versions of the `typescript` package are stored. A relative path is resolved relative to the current directory.
 
-### `TSTYCHE_TYPESCRIPT_MODULE` [#typescript-module]
+### `TSTYCHE_TYPESCRIPT_SPECIFIER` [#typescript-specifier]
 
 - Default: `typescript`
 - Type: string
 
-The module name or path to be used as the currently installed TypeScript module. The value is resolved using the [`import.meta.resolve()`](https://nodejs.org/docs/latest/api/esm.html#importmetaresolvespecifier) function.
+The module specifier to be used as the currently installed TypeScript module. The value is resolved using the [`import.meta.resolve()`](https://nodejs.org/docs/latest/api/esm.html#importmetaresolvespecifier) function.
 
 By default, TSTyche runs type tests using TypeScript currently installed in the project. When the path does not resolve, the `latest` version is used instead. To learn more, see the [`target`](./config-file.mdx#target) option.

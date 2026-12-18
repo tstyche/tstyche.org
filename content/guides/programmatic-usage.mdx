@@ -4,12 +4,6 @@ import { Note, Tip } from "@/components/Advice";
 
 Use the programmatic API to run TSTyche from scripts or integrate it with other tools.
 
-## Requirements
-
-The minimum supported Node.js version is `22.12`. It is recommended to use the latest [LTS release](https://nodejs.org/en/about/previous-releases).
-
-The lowest supported TypeScript version is `5.4`.
-
 ## `tstyche/tag` [#tstyche-tag]
 
 To run TSTyche from within a script or a runtime test, the `tstyche/tag` entry point provides a tagged template function.
@@ -62,6 +56,14 @@ import { Runner } from "tstyche/api";
 
 console.log(Runner.version);
 ```
+
+### Requirements
+
+The minimum supported Node.js version is `22.12`. It is recommended to use the latest [LTS release](https://nodejs.org/en/about/previous-releases).
+
+The lowest supported TypeScript version is `5.4`.
+
+The `typescript` and `@typescript/typescript6` packages to be installed as development dependencies.
 
 ### `Runner`
 
