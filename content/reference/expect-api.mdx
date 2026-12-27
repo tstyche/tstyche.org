@@ -90,9 +90,10 @@ test("Card", () => {
 
 The props object is interpreted as JSX syntax:
 
-- `{ text: "Send", active: false }`, becomes `<Component text={"Send"} active={false} />`
-- `{ "data-testid": "submit-btn" }`, becomes `<Component data-testid={"submit-btn"} />`
-- `{ ...userData }`, becomes `<Component {...userData} />`
+- `{ text: "Send", active: false }` becomes `<Component text={"Send"} active={false} />`
+- `{ "data-testid": "submit-btn" }` becomes `<Component data-testid={"submit-btn"} />`
+- `{ id, style }` becomes `<Component id={id} style={style} />`
+- `{ ...userData }` becomes `<Component {...userData} />`
 
 Spread props do not undergo [excess property checks](../explanations/type-inference.mdx#excess-property-checks).
 

@@ -11,6 +11,26 @@ The detailed changelog can be found in [TSTyche repository on GitHub](https://gi
 
 </Note>
 
+## TSTyche 8.1 [#tstyche-8-1]
+
+TSTyche 8.1 ships with improvements to the `.toAcceptProps()` matcher. The `checkDeclarationFiles` and `checkSuppressedErrors` config options are now also available as command line options.
+
+### Matchers
+
+#### `.toAcceptProps()` [#to-accept-props]
+
+The `.toAcceptProps()` matcher now allows passing shorthand properties: `{ id, style }` becomes `<Component id={id} style={style} />`.
+
+### Command Line
+
+#### `--checkDeclarationFiles` [#check-declaration-files]
+
+Check declaration files for type errors.
+
+#### `--checkSuppressedErrors` [#check-suppressed-errors]
+
+Check errors suppressed by `@ts-expect-error` directives in the test files.
+
 ## TSTyche 8.0  [#tstyche-8-0]
 
 TSTyche 8.0 ships with support for TypeScript 7.

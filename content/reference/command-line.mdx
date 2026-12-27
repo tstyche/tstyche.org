@@ -36,6 +36,30 @@ An option does not take a value if its type is not specified. Otherwise, how the
 
 Relative paths are resolved relative to the current directory.
 
+### `--checkDeclarationFiles` [#check-declaration-files]
+
+- Default: `true`
+- Type: `boolean`
+
+Check declaration files for type errors.
+
+When `checkDeclarationFiles` is enabled, all the `.d.ts` files in the project (not including files from the `node_modules` directories) are checked for type errors.
+
+<Tip>
+
+If type declarations in the project are already checked by `tsc`, this option can be disabled to improve performance. When `checkDeclarationFiles` is disabled, only test and fixture files are checked.
+
+</Tip>
+
+### `--checkSuppressedErrors` [#check-suppressed-errors]
+
+- Default: `true`
+- Type: `boolean`
+
+Check errors suppressed by `@ts-expect-error` directives in the test files.
+
+To learn more, see the [Expect Errors](../guides/expect-errors.mdx#when-the-error-matters) page.
+
 ### `--config` [#config]
 
 - Type: string

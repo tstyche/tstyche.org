@@ -29,7 +29,7 @@
     "@types/node": "^24.11.0",
     "@types/react": "^19.2.17",
     "pagefind": "^1.5.2",
-    "tstyche": "^7.2.2",
+    "tstyche": "^8.1.0",
     "typescript": "^5.9.3"
   }
 }
